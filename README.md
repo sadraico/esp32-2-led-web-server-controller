@@ -53,6 +53,7 @@ Avoid:
 
 - **SSID:** `ESP32_Rede`
 - **Password:** `12345678`
+- **IP:** `192.168.4.1`
 
 ## How to Use
 
