@@ -1,6 +1,8 @@
-# ESP32 2-LED Web Server
+# ESP32 2-LEDs Web Server Controller  | 2026 | ArduinoDroid
 
 A simple ESP32 project that lets you control 2 LEDs from a browser using a built-in web server.
+
+![](https://github.com/sadraico/esp32-2-led-web-server-controller/blob/main/images/Screenshot_20260724-003419%20(1).png). 
 
 ## Overview
 
